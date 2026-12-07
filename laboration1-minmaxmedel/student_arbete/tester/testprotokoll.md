@@ -15,55 +15,55 @@ Dokumentera minst tre egna testfall. Välj testfallen så att de tillsammans und
 
 ## Eget test 1
 
-**Vad vill du kontrollera med testet?**
+**Vad vill du kontrollera med testet?** enkel indata med viss antal nummer
 
-**Indata:**
+**Indata:** 8 2 12
 
-**Förväntat minimum:**
+**Förväntat minimum:** 2
 
-**Förväntat maximum:**
+**Förväntat maximum:** 12
 
-**Förväntat medelvärde:**
+**Förväntat medelvärde:** 7.3333333
 
-**Programmets resultat:**
+**Programmets resultat:** 7.33
 
-**Godkänt:** Ja / Nej
+**Godkänt:** Ja
 
 ---
 
 ## Eget test 2
 
-**Vad vill du kontrollera med testet?**
+**Vad vill du kontrollera med testet?** enkel indata med fler än 10 nummer
 
-**Indata:**
+**Indata:** 5 1 0 7 23 77 123 8 23 55 434 1111 2 9
 
-**Förväntat minimum:**
+**Förväntat minimum:** 0
 
-**Förväntat maximum:**
+**Förväntat maximum:** 1111
 
-**Förväntat medelvärde:**
+**Förväntat medelvärde:** 134.142
 
-**Programmets resultat:**
+**Programmets resultat:** 134.14
 
-**Godkänt:** Ja / Nej
+**Godkänt:** Ja
 
 ---
 
 ## Eget test 3
 
-**Vad vill du kontrollera med testet?**
+**Vad vill du kontrollera med testet?** om decimaler fungerar 
 
-**Indata:**
+**Indata:** 5.5 6.2 14.5
 
-**Förväntat minimum:**
+**Förväntat minimum:** 5.5 
 
-**Förväntat maximum:**
+**Förväntat maximum:** 14.5
 
-**Förväntat medelvärde:**
+**Förväntat medelvärde:** 8.73
 
-**Programmets resultat:**
+**Programmets resultat:** 5
 
-**Godkänt:** Ja / Nej
+**Godkänt:** Nej
 
 ---
 
@@ -77,12 +77,15 @@ När de små testerna är godkända kör du:
 
 Dokumentera programmets resultat:
 
-**Minimum:**
+**Minimum:** -8
 
-**Maximum:**
+**Maximum:** 991 
 
-**Medelvärde:**
+**Medelvärde:** 489.15
 
 ## Kort slutsats
 
 Skriv 1-3 meningar om vad dina tester ger dig för anledning att tro om programmets korrekthet.
+
+Programmet fungerar relativt bra. verkar inte kunna tolka och kalkulera decimaler men detta är enkelt fixat om man
+byter ut int (tal, min_tal, max_tal) till double (tal, min_tal, max_tal) så att inmatning av decimaler fungerar.
