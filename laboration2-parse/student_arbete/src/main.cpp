@@ -19,7 +19,7 @@ namespace {
 const std::string INPUT_FILE = "data/names.txt";
 const std::string OUTPUT_FILE = "data/output.txt";
 
-// Tar bort blanktecken (inkl. '\r' från Windows-radslut) i början och slutet.
+// tar bort blanktecken (inkl. '\r' från Windows-radslut) i början och slutet.
 std::string trim(const std::string& s) {
     const std::string ws = " \t\r\n";
     std::size_t first = s.find_first_not_of(ws);
@@ -30,7 +30,7 @@ std::string trim(const std::string& s) {
     return s.substr(first, last - first + 1);
 }
 
-// Förnamn = första ordet, efternamn = sista ordet på namnraden.
+// förnamn = första ordet, efternamn = sista ordet på namnraden.
 void splitName(const std::string& fullName, std::string& first, std::string& last) {
     const std::string ws = " \t";
     std::size_t firstEnd = fullName.find_first_of(ws);
@@ -44,28 +44,38 @@ void splitName(const std::string& fullName, std::string& first, std::string& las
     last = fullName.substr(lastStart + 1);
 }
 
-// Näst sista siffran i ÅÅMMDDNNNN: jämn -> [K], udda -> [M].
+// denna delen kollar personnumret för att skriva ut M eller K
 std::string M_K(const std::string& pnr) {
     char digit = pnr[pnr.size() - 2];
     int value = digit - '0';
     return (value % 2 == 0) ? "[K]" : "[M]";
 }
 
-}  // namespace
+
+}  
 
 int main() {
-    std::ifstream in(INPUT_FILE);
+
+    std::ifstream in(INPUT_FILE); 
+
+    // dubbelkollar om filen kan öppnas vid definierad in, annars skriver ut följade kod
     if (!in) {
         std::cerr << "Kunde inte öppna indatafilen: " << INPUT_FILE << '\n';
         return 1;
     }
 
+    // samma som innan, men endast vid out.
     std::ofstream out(OUTPUT_FILE);
     if (!out) {
         std::cerr << "Kunde inte öppna utdatafilen: " << OUTPUT_FILE << '\n';
         return 1;
     }
 
+    /*  här tar vi all inmatad data från
+        in-filen och skriver ut enligt (efternamn, namn
+        personnummer i formen av M eller K,
+        adress)
+    */
     std::string nameLine, pnrLine, addressLine;
     while (std::getline(in, nameLine) &&
            std::getline(in, pnrLine) &&
@@ -80,6 +90,5 @@ int main() {
         out << lastName << ", " << firstName << ' ' << M_K(pnrLine) << '\n';
         out << addressLine << '\n';
     }
-
     return 0;
 }
