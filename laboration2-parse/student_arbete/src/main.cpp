@@ -49,10 +49,6 @@ std::string M_K(const std::string& pnr) {
     char digit = pnr[pnr.size() - 2];
     int value = digit - '0';
     return (value % 2 == 0) ? "[K]" : "[M]";
-}
-
-
-}  
 
 int main() {
 
