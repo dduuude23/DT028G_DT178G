@@ -2,14 +2,7 @@
     Laboration 3 - sort
     C++ fil
     Filnamn: main.cpp
-    Skrivet av: Teklemariam Kesete Okubay
-    Skapat datum: 2026-12-04
-    Senast ändrat: 2026-12-09
-    Kurs: introduktion till programmering
-    Handledare: Mikael hasselmal
-    Beskrivning: Programmet länkar olika filer och sedan
-    sorterar indata till en utfil.
-    
+
 */    
 
 #include <iostream>
