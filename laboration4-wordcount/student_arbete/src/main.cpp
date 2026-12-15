@@ -20,7 +20,7 @@ int main() {
     */
 
     //ändra för att skriva ut mer ord.
-    constexpr std::size_t Top_n = 10;
+    constexpr std::size_t Top_n = 50;
 
     /*
     definiera vilken fil vi använder. 
