@@ -22,6 +22,7 @@ int main()
 {
     //relativ sökväg för highscore
     const std::string highscoreFil = "data.txt";
+    //våran random-gen 
     std::mt19937 slump(std::random_device{}());
 
     std::cout << "Välkommen till Bulls and Cows!\n";
