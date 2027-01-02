@@ -3,6 +3,8 @@
 #include <string>
 #include <vector>
 
+//ändra dessa ifall du vill ha fler kolumner eller längre namn
+
 constexpr std::size_t MAX_PLACERINGAR = 10;
 constexpr std::size_t MAX_NAMNLANGD = 20;
 
