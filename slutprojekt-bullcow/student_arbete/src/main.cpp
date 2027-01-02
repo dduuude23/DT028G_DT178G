@@ -11,6 +11,7 @@
     
 */ 
 
+//filer som är länkade 
 #include "inmatning.hpp"
 #include "spel.hpp"
 
